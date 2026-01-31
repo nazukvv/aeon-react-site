@@ -1,0 +1,3 @@
+# For deployment helpers only (not for Node.js)
+# If you use Python for deployment scripts, add them here.
+# For Node.js/Vite/React projects, use package.json for dependencies.
