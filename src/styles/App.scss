@@ -5,6 +5,10 @@ html, body, .app {
   overflow-x: hidden;
 }
 
+body.body-no-scroll {
+  overflow: hidden;
+}
+
 .app {
   position: relative;
   width: 100%;

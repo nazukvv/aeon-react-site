@@ -1,6 +1,9 @@
+import { useLanguage } from '../contexts/LanguageContext'
 import '../styles/Tokenomics.scss'
 
-export default function Tokenomics({ t }) {
+export default function Tokenomics() {
+  const { t } = useLanguage()
+
   const tokenDistribution = [
     { label: t.token_public, percentage: 30, color: '#06b6d4' },
     { label: t.token_marketing, percentage: 20, color: '#f59e0b' },

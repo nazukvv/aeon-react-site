@@ -196,6 +196,7 @@
   width: 80%;
   max-width: 350px;
   height: 100vh;
+  height: 100dvh;
   background: linear-gradient(135deg, rgba($dark-bg, 0.98) 0%, rgba($dark-bg, 0.95) 100%);
   backdrop-filter: blur(20px);
   padding: $spacing-md;
@@ -204,6 +205,8 @@
   z-index: 999;
   border-left: 2px solid $primary-color;
   overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
   animation: slideInRight 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   box-shadow: -8px 0 32px rgba($primary-color, 0.15);
 

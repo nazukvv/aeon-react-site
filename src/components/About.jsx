@@ -1,6 +1,9 @@
+import { useLanguage } from '../contexts/LanguageContext'
 import '../styles/About.scss'
 
-export default function About({ t }) {
+export default function About() {
+  const { t } = useLanguage()
+
   const features = [
     {
       title: t.about_privacy_title,

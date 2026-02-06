@@ -1,6 +1,9 @@
+import { useLanguage } from '../contexts/LanguageContext'
 import '../styles/Hero.scss'
 
-export default function Hero({ t }) {
+export default function Hero() {
+  const { t } = useLanguage()
+
   return (
     <section className="hero">
       <div className="container">

@@ -66,3 +66,10 @@ button {
   pointer-events: none;
   z-index: 0;
 }
+
+body.no-scroll {
+  overflow: hidden;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+}
