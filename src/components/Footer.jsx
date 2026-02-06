@@ -1,6 +1,8 @@
+import { useLanguage } from '../contexts/LanguageContext'
 import '../styles/Footer.scss'
 
-export default function Footer({ t }) {
+export default function Footer() {
+  const { t } = useLanguage()
   const currentYear = new Date().getFullYear()
 
   return (
@@ -13,7 +15,7 @@ export default function Footer({ t }) {
           </div>
           
           <div className="footer-section">
-            <h4>Quick Links</h4>
+            <h4>{t.footer_quick_links}</h4>
             <ul>
               <li><a href="#about">{t.nav_about}</a></li>
               <li><a href="#tokenomics">{t.nav_tokenomics}</a></li>
@@ -23,27 +25,27 @@ export default function Footer({ t }) {
           </div>
           
           <div className="footer-section">
-            <h4>Resources</h4>
+            <h4>{t.footer_resources}</h4>
             <ul>
-              <li><a href="#">{t.btn_litepaper}</a></li>
-              <li><a href="#">{t.btn_whitepaper}</a></li>
-              <li><a href="#">Documentation</a></li>
-              <li><a href="#">Security</a></li>
+              <li><a href="#docs">{t.btn_litepaper}</a></li>
+              <li><a href="#docs">{t.btn_whitepaper}</a></li>
+              <li><a href="#docs">{t.footer_documentation}</a></li>
+              <li><a href="#docs">{t.footer_security}</a></li>
             </ul>
           </div>
           
           <div className="footer-section">
-            <h4>Legal</h4>
+            <h4>{t.footer_legal}</h4>
             <ul>
-              <li><a href="#">Terms of Service</a></li>
-              <li><a href="#">Privacy Policy</a></li>
-              <li><a href="#">Cookie Policy</a></li>
+              <li><a href="#">{t.footer_terms}</a></li>
+              <li><a href="#">{t.footer_privacy}</a></li>
+              <li><a href="#">{t.footer_cookies}</a></li>
             </ul>
           </div>
         </div>
         
         <div className="footer-bottom">
-          <p>&copy; {currentYear} AEON. All rights reserved.</p>
+          <p>&copy; {currentYear} AEON. {t.footer_rights}</p>
         </div>
       </div>
     </footer>

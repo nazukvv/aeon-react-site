@@ -1,6 +1,9 @@
+import { useLanguage } from '../contexts/LanguageContext'
 import '../styles/Roadmap.scss'
 
-export default function Roadmap({ t }) {
+export default function Roadmap() {
+  const { t } = useLanguage()
+
   const roadmapItems = [
     { quarter: '2026 Q1', description: t.road_q1_26 },
     { quarter: '2026 Q2-Q3', description: t.road_q2_26 },

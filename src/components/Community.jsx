@@ -1,6 +1,9 @@
+import { useLanguage } from '../contexts/LanguageContext'
 import '../styles/Community.scss'
 
-export default function Community({ t }) {
+export default function Community() {
+  const { t } = useLanguage()
+
   const socialLinks = [
     { name: 'Twitter', icon: '𝕏', url: 'https://twitter.com/AeonCryptoOff' },
     { name: 'Telegram', icon: '✈️', url: 'https://t.me/Aeoncryptotg' },
@@ -13,7 +16,7 @@ export default function Community({ t }) {
         
         <div className="community-content">
           <p className="community-description">
-            Join our growing community of privacy advocates and crypto enthusiasts.
+            {t.community_description}
           </p>
           
           <div className="social-links">

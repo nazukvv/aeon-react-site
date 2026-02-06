@@ -1,8 +1,30 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
+import { useLanguage } from '../contexts/LanguageContext'
+import { SUPPORTED_LANGUAGES } from '../utils/constants'
 import '../styles/Navigation.scss'
 
-export default function Navigation({ language, setLanguage, t }) {
+export default function Navigation() {
+  const { language, setLanguage, t } = useLanguage()
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+
+  useEffect(() => {
+    if (mobileMenuOpen) {
+      const scrollY = window.scrollY
+      document.body.style.top = `-${scrollY}px`
+      document.body.classList.add('no-scroll')
+    } else {
+      const scrollY = document.body.style.top
+      document.body.classList.remove('no-scroll')
+      document.body.style.top = ''
+      window.scrollTo(0, parseInt(scrollY || '0', 10) * -1)
+    }
+    return () => {
+      const scrollY = document.body.style.top
+      document.body.classList.remove('no-scroll')
+      document.body.style.top = ''
+      window.scrollTo(0, parseInt(scrollY || '0', 10) * -1)
+    }
+  }, [mobileMenuOpen])
 
   const toggleMobileMenu = () => {
     setMobileMenuOpen(!mobileMenuOpen)
@@ -12,12 +34,8 @@ export default function Navigation({ language, setLanguage, t }) {
     setMobileMenuOpen(false)
   }
 
-  const handleLanguageChange = (lang) => {
-    setLanguage(lang)
-  }
-
   return (
-    <nav className="navbar">
+    <nav className="navbar" role="navigation" aria-label="Main navigation">
       <div className="container-nav">
         <div className="logo">AEON</div>
 
@@ -26,6 +44,7 @@ export default function Navigation({ language, setLanguage, t }) {
           className={`hamburger ${mobileMenuOpen ? 'active' : ''}`}
           onClick={toggleMobileMenu}
           aria-label="Toggle menu"
+          aria-expanded={mobileMenuOpen}
         >
           <span></span>
           <span></span>
@@ -42,12 +61,14 @@ export default function Navigation({ language, setLanguage, t }) {
         </div>
 
         {/* Language Selector */}
-        <div className="lang-selector">
-          {['en', 'ru', 'ua', 'zh'].map(lang => (
+        <div className="lang-selector" role="group" aria-label="Language selector">
+          {SUPPORTED_LANGUAGES.map(lang => (
             <button
               key={lang}
               className={`lang-btn ${language === lang ? 'active' : ''}`}
-              onClick={() => handleLanguageChange(lang)}
+              onClick={() => setLanguage(lang)}
+              aria-label={`Switch to ${lang.toUpperCase()}`}
+              aria-pressed={language === lang}
             >
               {lang.toUpperCase()}
             </button>
@@ -59,14 +80,15 @@ export default function Navigation({ language, setLanguage, t }) {
       {mobileMenuOpen && (
         <>
           <div className="mobile-menu-overlay" onClick={closeMobileMenu}></div>
-          <div className="mobile-menu">
+          <div className="mobile-menu" role="dialog" aria-label="Mobile navigation">
             <div className="mobile-menu-header">
               <span className="mobile-menu-title">AEON</span>
               <button 
                 className="mobile-menu-close"
                 onClick={closeMobileMenu}
+                aria-label="Close menu"
               >
-                ×
+                &times;
               </button>
             </div>
             <nav className="mobile-menu-nav">
@@ -78,12 +100,12 @@ export default function Navigation({ language, setLanguage, t }) {
             </nav>
             <div className="mobile-menu-footer">
               <div className="mobile-menu-langs">
-                {['en', 'ru', 'ua', 'zh'].map(lang => (
+                {SUPPORTED_LANGUAGES.map(lang => (
                   <button
                     key={lang}
                     className={`mobile-lang-btn ${language === lang ? 'active' : ''}`}
                     onClick={() => {
-                      handleLanguageChange(lang)
+                      setLanguage(lang)
                       closeMobileMenu()
                     }}
                   >
