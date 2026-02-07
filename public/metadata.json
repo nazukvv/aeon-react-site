@@ -3,5 +3,14 @@
   "symbol": "AEON",
   "description": "Decentralized privacy ecosystem on Solana.",
   "image": "https://aeoncrypto.org/favicon.png",
-  "external_url": "https://aeoncrypto.org"
+  "external_url": "https://aeoncrypto.org",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://aeoncrypto.org/favicon.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
 }
