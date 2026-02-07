@@ -25,15 +25,38 @@ In today's digital landscape, privacy is under constant threat:
 ### 3.1 AEON Messenger
 - **Wallet-to-Wallet**: No phone numbers or emails required. Access is granted exclusively through a Solana wallet (e.g., Phantom).
 - **ZK-Level Privacy**: Utilizing Zero-Knowledge proofs to ensure messages are encrypted and inaccessible to third parties.
-- **Confidential Payments**: Direct integration of $AEON transfers within chats using **Token-2022** extensions.
+- **Confidential Payments (v2)**: Planned integration of $AEON transfers within chats using **Token-2022** confidential transfer support once DEX infrastructure is ready.
 
 ### 3.2 Technological Edge
-- **Solana Token-2022**: Utilizing the most advanced token standard with support for confidential transfers and encrypted metadata.
+- **Solana Token-2022**: Launch version uses Metadata Pointer + Metadata extensions. Confidential transfers are planned for AEON v2.
 - **Performance**: Capable of 65,000+ transactions per second with sub-second finality.
 
 ---
 
-## 4. Tokenomics
+## 4. Token Details (Launch Version)
+
+- **Mint Address**: `xomHjN3bJJCQFywEa5Y2HWggq14vmekXsHuEmG19LMa`
+- **Standard**: Token-2022 (Solana)
+- **Total Supply**: 888,888,888 AEON
+- **Decimals**: 9
+- **Mint Authority**: Disabled
+- **Freeze Authority**: Disabled
+- **Extensions**: Metadata Pointer + Metadata
+- **Metadata URI**: https://aeoncrypto.org/metadata.json
+
+### 4.1 Confidential Transfers (Roadmap)
+The current launch token does **not** include the Confidential Transfer extension because DEX platforms do not support it yet.  
+AEON v2 (or the AEON Messenger release) will introduce full confidential transfers once DEX support is available.
+
+### 4.2 Liquidity & Trading
+- **Meteora DLMM Pool**: AEON/SOL with initial liquidity of 30M AEON + ~0.31 SOL (fee 0.25%).
+- **Jupiter Integration**: AEON is available for instant swaps on Jupiter.
+- **Raydium**: AEON liquidity is planned and supported alongside Meteora.
+- **Trade Link**: https://jup.ag/swap/SOL-xomHjN3bJJCQFywEa5Y2HWggq14vmekXsHuEmG19LMa
+
+---
+
+## 5. Tokenomics
 
 **Total Supply:** 888,888,888 AEON
 
@@ -49,7 +72,7 @@ In today's digital landscape, privacy is under constant threat:
 
 ---
 
-## 5. Marketing Strategy: Social Mining
+## 6. Marketing Strategy: Social Mining
 
 AEON employs an innovative growth model through **TikTok & Social Rewards**:
 - Users earn $AEON by creating viral content about the project.
@@ -58,7 +81,7 @@ AEON employs an innovative growth model through **TikTok & Social Rewards**:
 
 ---
 
-## 6. Roadmap
+## 7. Roadmap
 
 ### 2026 Q1: Launch & Liquidity
 - Official deployment of the AEON token on Solana Mainnet.
@@ -79,9 +102,9 @@ AEON employs an innovative growth model through **TikTok & Social Rewards**:
 
 ---
 
-## 7. Security & Compliance
+## 8. Security & Compliance
 
-- **Token Standard**: Token-2022 (Permit-based, Confidential Transfers).
+- **Token Standard**: Token-2022 (Metadata Pointer + Metadata; confidential transfers planned for AEON v2).
 - **Metadata**: Token metadata verified via aeoncrypto.org.
 - **Audit**: Scheduled smart contract audits by top-tier firms in Q3 2026.
 

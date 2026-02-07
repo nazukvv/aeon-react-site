@@ -1,2 +1,9 @@
 export const SUPPORTED_LANGUAGES = ['en', 'ru', 'ua', 'zh']
 export const STORAGE_KEY = 'aeon-language'
+
+export const AEON_TOKEN_ADDRESS = 'xomHjN3bJJCQFywEa5Y2HWggq14vmekXsHuEmG19LMa'
+export const AEON_METADATA_URL = 'https://aeoncrypto.org/metadata.json'
+export const AEON_JUPITER_SWAP_URL = 'https://jup.ag/swap/SOL-xomHjN3bJJCQFywEa5Y2HWggq14vmekXsHuEmG19LMa'
+export const AEON_SOLSCAN_URL = 'https://solscan.io/token/xomHjN3bJJCQFywEa5Y2HWggq14vmekXsHuEmG19LMa'
+export const AEON_RAYDIUM_SWAP_URL = 'https://raydium.io/swap/?inputCurrency=sol&outputCurrency=xomHjN3bJJCQFywEa5Y2HWggq14vmekXsHuEmG19LMa'
+export const AEON_METEORA_POOL_URL = 'https://www.meteora.ag/dlmm/4xaZtVuC8XyLg5XBbJXGyCGHbH7KSU8kGAGW6WSuhAhX'

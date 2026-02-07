@@ -4,6 +4,10 @@ import '../styles/Footer.scss'
 export default function Footer() {
   const { t } = useLanguage()
   const currentYear = new Date().getFullYear()
+  const socialLinks = [
+    { name: t.footer_twitter, url: 'https://twitter.com/AeonCryptoOff' },
+    { name: t.footer_telegram, url: 'https://t.me/Aeoncryptotg' }
+  ]
 
   return (
     <footer className="footer">
@@ -18,6 +22,7 @@ export default function Footer() {
             <h4>{t.footer_quick_links}</h4>
             <ul>
               <li><a href="#about">{t.nav_about}</a></li>
+              <li><a href="#buy">{t.nav_buy}</a></li>
               <li><a href="#tokenomics">{t.nav_tokenomics}</a></li>
               <li><a href="#roadmap">{t.nav_roadmap}</a></li>
               <li><a href="#community">{t.nav_community}</a></li>
@@ -31,6 +36,17 @@ export default function Footer() {
               <li><a href="#docs">{t.btn_whitepaper}</a></li>
               <li><a href="#docs">{t.footer_documentation}</a></li>
               <li><a href="#docs">{t.footer_security}</a></li>
+            </ul>
+          </div>
+
+          <div className="footer-section">
+            <h4>{t.footer_social}</h4>
+            <ul>
+              {socialLinks.map((link) => (
+                <li key={link.name}>
+                  <a href={link.url} target="_blank" rel="noopener noreferrer">{link.name}</a>
+                </li>
+              ))}
             </ul>
           </div>
           

@@ -1,6 +1,7 @@
 import { lazy, Suspense } from 'react'
 import Navigation from './components/Navigation'
 import Hero from './components/Hero'
+import BuySection from './components/BuySection'
 import About from './components/About'
 import Tokenomics from './components/Tokenomics'
 import Roadmap from './components/Roadmap'
@@ -17,6 +18,7 @@ function App() {
       <div className="overlay"></div>
       <Navigation />
       <Hero />
+      <BuySection />
       <About />
       <Tokenomics />
       <Roadmap />

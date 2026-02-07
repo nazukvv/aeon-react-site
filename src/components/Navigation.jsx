@@ -54,6 +54,7 @@ export default function Navigation() {
         {/* Desktop Menu */}
         <div className="desktop-menu">
           <a href="#about">{t.nav_about}</a>
+          <a href="#buy">{t.nav_buy}</a>
           <a href="#tokenomics">{t.nav_tokenomics}</a>
           <a href="#roadmap">{t.nav_roadmap}</a>
           <a href="#community">{t.nav_community}</a>
@@ -93,6 +94,7 @@ export default function Navigation() {
             </div>
             <nav className="mobile-menu-nav">
               <a href="#about" onClick={closeMobileMenu}>{t.nav_about}</a>
+              <a href="#buy" onClick={closeMobileMenu}>{t.nav_buy}</a>
               <a href="#tokenomics" onClick={closeMobileMenu}>{t.nav_tokenomics}</a>
               <a href="#roadmap" onClick={closeMobileMenu}>{t.nav_roadmap}</a>
               <a href="#community" onClick={closeMobileMenu}>{t.nav_community}</a>
