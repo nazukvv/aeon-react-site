@@ -2,10 +2,155 @@ export const translations = {
   en: {
     nav_about: 'About',
     nav_buy: 'Buy',
+    nav_bounty: 'TikTok Bounty',
+    nav_home: 'Home',
+    nav_rewards: 'Rewards',
+    nav_how: 'How it works',
+    nav_faq: 'FAQ',
+    nav_submit: 'Submit',
     nav_tokenomics: 'Tokenomics',
     nav_roadmap: 'Roadmap',
     nav_community: 'Community',
     nav_docs: 'Docs',
+    tiktokBounty: {
+      hero: {
+        title: 'Create Content. Earn $AEON',
+        subtitle: 'Get rewarded in cryptocurrency for TikTok videos about AEON',
+        cta: 'Start Earning',
+        tagline: 'Create. Earn. Repeat.',
+        description: 'Your content = your tokens. Create viral TikTok videos about AEON and earn up to 100,000 AEON per video. No friction. Just creativity.',
+        trust: ['AEON', 'Solana', 'Privacy-first']
+      },
+      rewards: {
+        title: 'Rewards for Views',
+        tooltip: 'We verify view stats manually',
+        beginner: {
+          title: 'Starter',
+          views1: '1,000 views = 500 AEON',
+          views2: '5,000 views = 3,000 AEON'
+        },
+        growing: {
+          title: 'Growing',
+          views1: '10,000 views = 7,000 AEON',
+          views2: '50,000 views = 40,000 AEON'
+        },
+        viral: {
+          title: 'Viral',
+          views: '100,000+ views = 100,000 AEON'
+        }
+      },
+      bonuses: {
+        title: 'Additional Bonuses',
+        creative: 'Creative: +2,000 AEON',
+        viral: 'Viral Hit: +5,000 AEON',
+        engagement: 'Engagement: +1,000 AEON',
+        educational: 'Educational: +3,000 AEON'
+      },
+      monthly: {
+        title: 'Monthly Contests',
+        bestVideo: 'Best Video: 50,000 AEON',
+        bestMeme: 'Best Meme: 20,000 AEON',
+        bestTutorial: 'Best Tutorial: 30,000 AEON'
+      },
+      howItWorks: {
+        title: 'How to Participate?',
+        step1: {
+          title: 'Create Video',
+          desc: 'Tell about AEON on TikTok. Minimum 30 seconds. Use hashtags #AEON #Solana'
+        },
+        step2: {
+          title: 'Add Hashtags',
+          desc: '#AEON #Solana #Crypto #Privacy. Mention @AeonCryptoOff. Link in description'
+        },
+        step3: {
+          title: 'Submit Application',
+          desc: 'Fill the form with video link. Specify your Solana wallet. Attach views screenshot'
+        },
+        step4: {
+          title: 'Get AEON',
+          desc: 'Review every Friday. Automatic payouts to wallet. Results on Twitter'
+        }
+      },
+      contentIdeas: {
+        title: 'Content Ideas',
+        badge: 'New trends every month',
+        ideas: [
+          'What is AEON in 30 seconds',
+          'How privacy works in crypto',
+          'Why Solana + Privacy = future',
+          'AEON Messenger review',
+          'Privacy memes',
+          'Testing AEON',
+          'AEON vs other privacy coins',
+          'How to buy AEON'
+        ]
+      },
+      rules: {
+        title: 'Rules',
+        note: 'Be creative, be honest, be original. We review every video manually and reward the best. Botting = ban.',
+        allowed: {
+          title: 'Allowed:',
+          items: [
+            'Original content',
+            'Creative formats',
+            'Honest reviews',
+            'Memes and humor',
+            'Tutorials'
+          ]
+        },
+        forbidden: {
+          title: 'Forbidden:',
+          items: [
+            'View botting',
+            'Copying content',
+            'Financial advice',
+            'Spam',
+            'Offensive content'
+          ]
+        }
+      },
+      faq: {
+        title: 'FAQ',
+        questions: [
+          {
+            q: 'Who can participate?',
+            a: 'Anyone 18+ with TikTok account and Solana wallet'
+          },
+          {
+            q: 'How are views verified?',
+            a: 'We check manually every Friday on TikTok'
+          },
+          {
+            q: 'When are payouts?',
+            a: 'Every Friday. Tokens sent within 48 hours'
+          },
+          {
+            q: 'Can I participate multiple times?',
+            a: 'Yes! Submit as many videos as you want'
+          },
+          {
+            q: 'What languages are supported?',
+            a: 'Any language, but English content gets priority'
+          },
+          {
+            q: 'What if I bot views?',
+            a: 'Permanent ban from the program'
+          }
+        ]
+      },
+      cta: {
+        submit: 'Submit Video',
+        learnMore: 'Learn More',
+        note: 'Opens Google Form in a new tab'
+      },
+      footer: {
+        twitter: 'Twitter: @AeonCryptoOff',
+        website: 'Website: aeoncrypto.org',
+        litepaper: 'Litepaper',
+        terms: 'Terms',
+        note: 'AEON is a privacy-focused cryptocurrency on Solana.'
+      }
+    },
     btn_buy: 'Buy AEON',
     btn_litepaper: 'Litepaper',
     btn_whitepaper: 'Whitepaper',
@@ -76,10 +221,155 @@ export const translations = {
   ru: {
     nav_about: 'О проекте',
     nav_buy: 'Купить',
+    nav_bounty: 'TikTok Bounty',
+    nav_home: 'Главная',
+    nav_rewards: 'Награды',
+    nav_how: 'Как участвовать',
+    nav_faq: 'FAQ',
+    nav_submit: 'Отправить',
     nav_tokenomics: 'Токеномика',
     nav_roadmap: 'Дорожная карта',
     nav_community: 'Сообщество',
     nav_docs: 'Документы',
+    tiktokBounty: {
+      hero: {
+        title: 'Создавай контент. Получай $AEON',
+        subtitle: 'Зарабатывай криптовалюту за видео о AEON в TikTok',
+        cta: 'Начать зарабатывать',
+        tagline: 'Создавай. Зарабатывай. Повторяй.',
+        description: 'Твой контент = Твои токены. Создавай вирусные видео о AEON в TikTok и получай до 100,000 AEON за видео. Без сложностей. Просто творчество.',
+        trust: ['AEON', 'Solana', 'Privacy-first']
+      },
+      rewards: {
+        title: 'Награды за просмотры',
+        tooltip: 'Мы проверяем статистику вручную',
+        beginner: {
+          title: 'Начинающий',
+          views1: '1,000 просмотров = 500 AEON',
+          views2: '5,000 просмотров = 3,000 AEON'
+        },
+        growing: {
+          title: 'Растущий',
+          views1: '10,000 просмотров = 7,000 AEON',
+          views2: '50,000 просмотров = 40,000 AEON'
+        },
+        viral: {
+          title: 'Вирусный',
+          views: '100,000+ просмотров = 100,000 AEON'
+        }
+      },
+      bonuses: {
+        title: 'Дополнительные бонусы',
+        creative: 'Креатив: +2,000 AEON',
+        viral: 'Вирусный хит: +5,000 AEON',
+        engagement: 'Вовлеченность: +1,000 AEON',
+        educational: 'Образовательный: +3,000 AEON'
+      },
+      monthly: {
+        title: 'Ежемесячные конкурсы',
+        bestVideo: 'Лучшее видео: 50,000 AEON',
+        bestMeme: 'Лучший мем: 20,000 AEON',
+        bestTutorial: 'Лучший туториал: 30,000 AEON'
+      },
+      howItWorks: {
+        title: 'Как участвовать?',
+        step1: {
+          title: 'Создай видео',
+          desc: 'Расскажи о AEON в TikTok. Минимум 30 секунд. Используй хештеги #AEON #Solana'
+        },
+        step2: {
+          title: 'Добавь хештеги',
+          desc: '#AEON #Solana #Crypto #Privacy. Упомяни @AeonCryptoOff. Ссылка в описании'
+        },
+        step3: {
+          title: 'Отправь заявку',
+          desc: 'Заполни форму со ссылкой на видео. Укажи Solana кошелек. Приложи скриншот просмотров'
+        },
+        step4: {
+          title: 'Получи AEON',
+          desc: 'Проверка каждую пятницу. Автоматические выплаты на кошелек. Результаты в Twitter'
+        }
+      },
+      contentIdeas: {
+        title: 'Идеи для видео',
+        badge: 'Новые тренды каждый месяц',
+        ideas: [
+          'Что такое AEON за 30 секунд',
+          'Как работает приватность в крипто',
+          'Почему Solana + Приватность = будущее',
+          'Обзор AEON Messenger',
+          'Мемы про приватность',
+          'Тестирую AEON',
+          'AEON vs другие privacy монеты',
+          'Как купить AEON'
+        ]
+      },
+      rules: {
+        title: 'Правила',
+        note: 'Будь креативным, будь честным, будь оригинальным. Мы проверяем каждое видео вручную и награждаем лучшие. Накрутка = бан.',
+        allowed: {
+          title: 'Разрешено:',
+          items: [
+            'Оригинальный контент',
+            'Креативные форматы',
+            'Честные обзоры',
+            'Мемы и юмор',
+            'Туториалы'
+          ]
+        },
+        forbidden: {
+          title: 'Запрещено:',
+          items: [
+            'Накрутка просмотров',
+            'Копирование контента',
+            'Финансовые советы',
+            'Спам',
+            'Оскорбительный контент'
+          ]
+        }
+      },
+      faq: {
+        title: 'Частые вопросы',
+        questions: [
+          {
+            q: 'Кто может участвовать?',
+            a: 'Любой 18+ с аккаунтом TikTok и Solana кошельком'
+          },
+          {
+            q: 'Как проверяются просмотры?',
+            a: 'Мы проверяем вручную каждую пятницу на TikTok'
+          },
+          {
+            q: 'Когда выплаты?',
+            a: 'Каждую пятницу. Токены отправляются в течение 48 часов'
+          },
+          {
+            q: 'Можно ли участвовать несколько раз?',
+            a: 'Да! Отправляйте сколько угодно видео'
+          },
+          {
+            q: 'Какие языки поддерживаются?',
+            a: 'Любые, но английский контент в приоритете'
+          },
+          {
+            q: 'Что если накручу просмотры?',
+            a: 'Постоянный бан из программы'
+          }
+        ]
+      },
+      cta: {
+        submit: 'Отправить видео',
+        learnMore: 'Узнать больше',
+        note: 'Форма откроется в новой вкладке'
+      },
+      footer: {
+        twitter: 'Twitter: @AeonCryptoOff',
+        website: 'Website: aeoncrypto.org',
+        litepaper: 'Litepaper',
+        terms: 'Правила (Terms)',
+        note: 'AEON — privacy-focused криптовалюта на Solana.'
+      }
+    },
     btn_buy: 'Купить AEON',
     btn_litepaper: 'Litepaper',
     btn_whitepaper: 'Whitepaper',
@@ -150,6 +440,12 @@ export const translations = {
   ua: {
     nav_about: 'Про проект',
     nav_buy: 'Купити',
+    nav_bounty: 'TikTok Bounty',
+    nav_home: 'Головна',
+    nav_rewards: 'Нагороди',
+    nav_how: 'Як взяти участь',
+    nav_faq: 'FAQ',
+    nav_submit: 'Надіслати',
     nav_tokenomics: 'Tokenomics',
     nav_roadmap: 'Дорожна карта',
     nav_community: 'Спільнота',
@@ -220,10 +516,155 @@ export const translations = {
     loading_litepaper: 'Завантаження litepaper...',
     error_load_litepaper: 'Не вдалося завантажити litepaper. Спробуйте ще раз.',
     btn_retry: 'Повторити',
+    tiktokBounty: {
+      hero: {
+        title: 'Створюй контент. Отримуй $AEON',
+        subtitle: 'Заробляй криптовалюту за відео про AEON у TikTok',
+        cta: 'Почати заробляти',
+        tagline: 'Створюй. Заробляй. Повторюй.',
+        description: 'Твій контент = твої токени. Створюй вірусні відео про AEON у TikTok і отримуй до 100,000 AEON за відео. Без бар’єрів. Просто творчість.',
+        trust: ['AEON', 'Solana', 'Privacy-first']
+      },
+      rewards: {
+        title: 'Нагороди за перегляди',
+        tooltip: 'Ми перевіряємо статистику вручну',
+        beginner: {
+          title: 'Початківець',
+          views1: '1,000 переглядів = 500 AEON',
+          views2: '5,000 переглядів = 3,000 AEON'
+        },
+        growing: {
+          title: 'Зростаючий',
+          views1: '10,000 переглядів = 7,000 AEON',
+          views2: '50,000 переглядів = 40,000 AEON'
+        },
+        viral: {
+          title: 'Вірусний',
+          views: '100,000+ переглядів = 100,000 AEON'
+        }
+      },
+      bonuses: {
+        title: 'Додаткові бонуси',
+        creative: 'Креатив: +2,000 AEON',
+        viral: 'Вірусний хіт: +5,000 AEON',
+        engagement: 'Залученість: +1,000 AEON',
+        educational: 'Освітній: +3,000 AEON'
+      },
+      monthly: {
+        title: 'Щомісячні конкурси',
+        bestVideo: 'Найкраще відео: 50,000 AEON',
+        bestMeme: 'Найкращий мем: 20,000 AEON',
+        bestTutorial: 'Найкращий туторіал: 30,000 AEON'
+      },
+      howItWorks: {
+        title: 'Як взяти участь?',
+        step1: {
+          title: 'Створи відео',
+          desc: 'Розкажи про AEON у TikTok. Мінімум 30 секунд. Використовуй хештеги #AEON #Solana'
+        },
+        step2: {
+          title: 'Додай хештеги',
+          desc: '#AEON #Solana #Crypto #Privacy. Згадай @AeonCryptoOff. Посилання в описі'
+        },
+        step3: {
+          title: 'Надішли заявку',
+          desc: 'Заповни форму з посиланням на відео. Вкажи Solana wallet. Додай скріншот переглядів'
+        },
+        step4: {
+          title: 'Отримай AEON',
+          desc: 'Перевірка щоп’ятниці. Автовиплати на wallet. Результати в Twitter'
+        }
+      },
+      contentIdeas: {
+        title: 'Ідеї для відео',
+        badge: 'Нові тренди щомісяця',
+        ideas: [
+          'Що таке AEON за 30 секунд',
+          'Як працює privacy у крипто',
+          'Чому Solana + Privacy = майбутнє',
+          'Огляд AEON Messenger',
+          'Меми про приватність',
+          'Тестую AEON',
+          'AEON vs інші privacy coins',
+          'Як купити AEON'
+        ]
+      },
+      rules: {
+        title: 'Правила',
+        note: 'Будь креативним, будь чесним, будь оригінальним. Ми перевіряємо кожне відео вручну й нагороджуємо найкращі. Накрутка = бан.',
+        allowed: {
+          title: 'Дозволено:',
+          items: [
+            'Оригінальний контент',
+            'Креативні формати',
+            'Чесні огляди',
+            'Меми та гумор',
+            'Туторіали'
+          ]
+        },
+        forbidden: {
+          title: 'Заборонено:',
+          items: [
+            'Накрутка переглядів',
+            'Копіювання контенту',
+            'Фінансові поради',
+            'Спам',
+            'Образливий контент'
+          ]
+        }
+      },
+      faq: {
+        title: 'FAQ',
+        questions: [
+          {
+            q: 'Хто може брати участь?',
+            a: 'Будь-хто 18+ з акаунтом TikTok і Solana wallet'
+          },
+          {
+            q: 'Як перевіряються перегляди?',
+            a: 'Ми перевіряємо вручну щоп’ятниці в TikTok'
+          },
+          {
+            q: 'Коли виплати?',
+            a: 'Щоп’ятниці. Токени надсилаються протягом 48 годин'
+          },
+          {
+            q: 'Чи можна брати участь кілька разів?',
+            a: 'Так! Надсилай скільки завгодно відео'
+          },
+          {
+            q: 'Які мови підтримуються?',
+            a: 'Будь-які, але англомовний контент у пріоритеті'
+          },
+          {
+            q: 'Що якщо накручу перегляди?',
+            a: 'Постійний бан у програмі'
+          }
+        ]
+      },
+      cta: {
+        submit: 'Надіслати відео',
+        learnMore: 'Дізнатися більше',
+        note: 'Форма відкриється в новій вкладці'
+      },
+      footer: {
+        twitter: 'Twitter: @AeonCryptoOff',
+        website: 'Website: aeoncrypto.org',
+        litepaper: 'Litepaper',
+        terms: 'Правила (Terms)',
+        note: 'AEON — privacy-focused криптовалюта на Solana.'
+      }
+    },
   },
   zh: {
     nav_about: '关于',
     nav_buy: '购买',
+    nav_bounty: 'TikTok Bounty',
+    nav_home: '首页',
+    nav_rewards: '奖励',
+    nav_how: '如何参与',
+    nav_faq: 'FAQ',
+    nav_submit: '提交',
     nav_tokenomics: '代币经济',
     nav_roadmap: '路线图',
     nav_community: '社区',
@@ -294,5 +735,144 @@ export const translations = {
     loading_litepaper: '正在加载 litepaper...',
     error_load_litepaper: '加载 litepaper 失败。请重试。',
     btn_retry: '重试',
+    tiktokBounty: {
+      hero: {
+        title: '创作内容。赚取 $AEON',
+        subtitle: '在 TikTok 发布 AEON 视频并获得加密奖励',
+        cta: '开始赚钱',
+        tagline: '创作。赚钱。重复。',
+        description: '你的内容 = 你的代币。发布关于 AEON 的爆款 TikTok 视频，每条最高可得 100,000 AEON。零门槛，尽情创作。',
+        trust: ['AEON', 'Solana', 'Privacy-first']
+      },
+      rewards: {
+        title: '观看奖励',
+        tooltip: '我们手动核验数据',
+        beginner: {
+          title: '新手',
+          views1: '1,000 次观看 = 500 AEON',
+          views2: '5,000 次观看 = 3,000 AEON'
+        },
+        growing: {
+          title: '成长',
+          views1: '10,000 次观看 = 7,000 AEON',
+          views2: '50,000 次观看 = 40,000 AEON'
+        },
+        viral: {
+          title: '爆款',
+          views: '100,000+ 次观看 = 100,000 AEON'
+        }
+      },
+      bonuses: {
+        title: '额外奖励',
+        creative: '创意：+2,000 AEON',
+        viral: '爆款：+5,000 AEON',
+        engagement: '互动：+1,000 AEON',
+        educational: '科普：+3,000 AEON'
+      },
+      monthly: {
+        title: '月度竞赛',
+        bestVideo: '最佳视频：50,000 AEON',
+        bestMeme: '最佳梗图：20,000 AEON',
+        bestTutorial: '最佳教程：30,000 AEON'
+      },
+      howItWorks: {
+        title: '如何参与？',
+        step1: {
+          title: '制作视频',
+          desc: '在 TikTok 介绍 AEON。至少 30 秒。使用 #AEON #Solana'
+        },
+        step2: {
+          title: '添加标签',
+          desc: '#AEON #Solana #Crypto #Privacy。@AeonCryptoOff。简介放链接'
+        },
+        step3: {
+          title: '提交申请',
+          desc: '填写表单并附视频链接。填写 Solana wallet。上传观看截图'
+        },
+        step4: {
+          title: '领取 AEON',
+          desc: '每周五审核。自动发放至 wallet。结果发布在 Twitter'
+        }
+      },
+      contentIdeas: {
+        title: '视频创意',
+        badge: '每月新趋势',
+        ideas: [
+          '30 秒了解 AEON',
+          '隐私在加密中如何实现',
+          '为什么 Solana + Privacy = 未来',
+          'AEON Messenger 评测',
+          '隐私梗图',
+          '测试 AEON',
+          'AEON 对比其他 privacy coins',
+          '如何购买 AEON'
+        ]
+      },
+      rules: {
+        title: '规则',
+        note: '保持创意、真实、原创。我们人工审核每条视频并奖励优秀作品。刷量 = 封禁。',
+        allowed: {
+          title: '允许：',
+          items: [
+            '原创内容',
+            '创意形式',
+            '真实测评',
+            '梗图与幽默',
+            '教程'
+          ]
+        },
+        forbidden: {
+          title: '禁止：',
+          items: [
+            '刷量',
+            '抄袭内容',
+            '理财建议',
+            '垃圾信息',
+            '冒犯性内容'
+          ]
+        }
+      },
+      faq: {
+        title: 'FAQ',
+        questions: [
+          {
+            q: '谁可以参与？',
+            a: '任何 18+ 的 TikTok 用户与 Solana wallet'
+          },
+          {
+            q: '观看数据如何核验？',
+            a: '我们每周五在 TikTok 手动核验'
+          },
+          {
+            q: '何时发放奖励？',
+            a: '每周五发放，48 小时内到账'
+          },
+          {
+            q: '可以多次参与吗？',
+            a: '可以！你可以提交任意数量的视频'
+          },
+          {
+            q: '支持哪些语言？',
+            a: '任何语言，但英文内容优先'
+          },
+          {
+            q: '刷量会怎样？',
+            a: '将被永久封禁'
+          }
+        ]
+      },
+      cta: {
+        submit: '提交视频',
+        learnMore: '了解更多',
+        note: '表单将在新标签页打开'
+      },
+      footer: {
+        twitter: 'Twitter: @AeonCryptoOff',
+        website: 'Website: aeoncrypto.org',
+        litepaper: 'Litepaper',
+        terms: '规则 (Terms)',
+        note: 'AEON 是 Solana 上的隐私加密货币.'
+      }
+    },
   }
 };

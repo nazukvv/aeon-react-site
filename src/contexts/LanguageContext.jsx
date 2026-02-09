@@ -27,6 +27,27 @@ function getInitialLanguage() {
   return 'en'
 }
 
+function mergeTranslations(base, override) {
+  if (Array.isArray(base)) {
+    return Array.isArray(override) ? override : base
+  }
+
+  if (typeof base !== 'object' || base === null) {
+    return override ?? base
+  }
+
+  const merged = { ...base }
+  if (!override || typeof override !== 'object') {
+    return merged
+  }
+
+  Object.keys(override).forEach((key) => {
+    merged[key] = mergeTranslations(base[key], override[key])
+  })
+
+  return merged
+}
+
 export function LanguageProvider({ children }) {
   const [language, setLanguageState] = useState(getInitialLanguage)
 
@@ -41,7 +62,7 @@ export function LanguageProvider({ children }) {
     }
   }, [])
 
-  const t = translations[language]
+  const t = mergeTranslations(translations.en, translations[language])
 
   return (
     <LanguageContext.Provider value={{ language, setLanguage, t }}>
