@@ -10,7 +10,7 @@ export default function Community() {
   ]
 
   return (
-    <section id="community" className="community">
+    <section id="community" className="community reveal">
       <div className="container">
         <h2 className="section-title">{t.nav_community}</h2>
         

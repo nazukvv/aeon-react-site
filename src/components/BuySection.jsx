@@ -36,7 +36,7 @@ export default function BuySection() {
   }
 
   return (
-    <section id="buy" className="buy-section">
+    <section id="buy" className="buy-section reveal">
       <div className="container">
         <div className="buy-hero">
           <div className="buy-hero-content">

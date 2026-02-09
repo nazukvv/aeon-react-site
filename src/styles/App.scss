@@ -16,6 +16,11 @@ body.body-no-scroll {
   background: linear-gradient(135deg, $dark-bg 0%, $card-bg 50%, $dark-bg 100%);
 }
 
+.app-content {
+  position: relative;
+  z-index: 2;
+}
+
 .overlay {
   position: fixed;
   top: 0;
@@ -26,7 +31,7 @@ body.body-no-scroll {
     radial-gradient(circle at 20% 50%, rgba($primary-color, 0.1) 0%, transparent 50%),
     radial-gradient(circle at 80% 80%, rgba($secondary-color, 0.05) 0%, transparent 50%);
   pointer-events: none;
-  z-index: 0;
+  z-index: 1;
 }
 
 .container {
@@ -91,4 +96,15 @@ body.body-no-scroll {
     background: $secondary-color;
     color: $dark-bg;
   }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
 }

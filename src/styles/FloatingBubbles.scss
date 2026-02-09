@@ -1,0 +1,30 @@
+@use 'variables' as *;
+
+.floating-bubbles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.3) 0%, rgba(59, 130, 246, 0.18) 50%, transparent 100%);
+  filter: blur(20px);
+  animation: floatBubble infinite ease-in-out;
+}
+
+@keyframes floatBubble {
+  0%, 100% {
+    transform: translateY(0) translateX(0) scale(1);
+  }
+  25% {
+    transform: translateY(-30px) translateX(20px) scale(1.05);
+  }
+  50% {
+    transform: translateY(-60px) translateX(-20px) scale(0.95);
+  }
+  75% {
+    transform: translateY(-30px) translateX(30px) scale(1.03);
+  }
+}

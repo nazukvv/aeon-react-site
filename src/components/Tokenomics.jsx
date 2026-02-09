@@ -15,7 +15,7 @@ export default function Tokenomics() {
   ]
 
   return (
-    <section id="tokenomics" className="tokenomics">
+    <section id="tokenomics" className="tokenomics reveal">
       <div className="container">
         <h2 className="section-title">{t.token_title}</h2>
         <p style={{ textAlign: 'center', color: '#a8adc7', marginBottom: '2rem' }}>{t.token_supply}</p>

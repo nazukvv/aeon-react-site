@@ -10,7 +10,7 @@
   margin-top: $spacing-3xl;
 
   .container {
-    max-width: 1200px;
+    max-width: 1400px;
     margin: 0 auto;
     padding: 0 $spacing-lg;
   }
@@ -18,19 +18,12 @@
 
 .footer-content {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: $spacing-lg;
   margin-bottom: $spacing-xl;
 }
 
-.footer-section {
-  h3 {
-    font-family: $font-primary;
-    font-size: 1.2rem;
-    @include gradient-text();
-    margin-bottom: $spacing-md;
-  }
-
+.footer-column {
   h4 {
     color: $secondary-color;
     font-size: 1rem;
@@ -41,6 +34,7 @@
     color: $text-light;
     line-height: 1.6;
     font-size: 0.9rem;
+    margin-bottom: $spacing-sm;
   }
 
   ul {
@@ -48,26 +42,69 @@
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
+  }
 
-    li a {
-      color: $text-light;
-      text-decoration: none;
-      transition: color $transition-base;
-      font-size: 0.9rem;
+  a {
+    color: $text-light;
+    text-decoration: none;
+    transition: color $transition-base, transform $transition-base;
+    font-size: 0.9rem;
 
-      &:hover {
-        color: $secondary-color;
-      }
+    &:hover {
+      color: $secondary-color;
+      transform: translateY(-2px);
     }
+  }
+}
+
+.footer-social {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.footer-email {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: $primary-color;
+  font-weight: 500;
+
+  &:hover {
+    color: #a78bfa;
+    transform: translateX(4px);
   }
 }
 
 .footer-bottom {
   border-top: 1px solid $border-color;
   padding-top: $spacing-lg;
-  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: $spacing-md;
   color: $text-light;
   font-size: 0.9rem;
+
+  @include media-md {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.footer-bottom-links {
+  display: flex;
+  gap: 1rem;
+
+  a {
+    color: $text-light;
+    font-size: 0.85rem;
+    transition: color $transition-base;
+
+    &:hover {
+      color: $secondary-color;
+    }
+  }
 }
 
 @include media-lg {
@@ -88,11 +125,7 @@
     gap: $spacing-lg;
   }
 
-  .footer-section {
-    h3 {
-      font-size: 1rem;
-    }
-
+  .footer-column {
     h4 {
       font-size: 0.9rem;
     }
@@ -118,16 +151,13 @@
     gap: $spacing-md;
   }
 
-  .footer-section {
-    h3 {
-      font-size: 0.9rem;
-    }
-
+  .footer-column {
     h4 {
       font-size: 0.8rem;
     }
 
-    p, ul li a {
+    p,
+    ul li a {
       font-size: 0.75rem;
     }
   }

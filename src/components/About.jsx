@@ -20,9 +20,9 @@ export default function About() {
   ]
 
   return (
-    <section id="about" className="about">
+    <section id="about" className="about reveal">
       <div className="container">
-        <h2 className="section-title">{t.about_title} AEON</h2>
+        <h2 className="section-title">{t.about_title}</h2>
         <div className="features-grid">
           {features.map((feature, index) => (
             <div key={index} className="feature-card">

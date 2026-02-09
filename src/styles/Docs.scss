@@ -28,47 +28,6 @@
   }
 }
 
-.docs-tabs {
-  display: flex;
-  gap: 1rem;
-  margin-bottom: 3rem;
-  justify-content: center;
-  flex-wrap: wrap;
-
-  @include media-sm {
-    margin-bottom: 2rem;
-  }
-}
-
-.tab-btn {
-  background: rgba($primary-color, 0.1);
-  color: $text-light;
-  border: 2px solid rgba($primary-color, 0.3);
-  padding: $spacing-sm $spacing-lg;
-  border-radius: $radius-md;
-  cursor: pointer;
-  font-weight: 600;
-  font-size: 1rem;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-
-  @include media-sm {
-    padding: $spacing-xs $spacing-md;
-    font-size: 0.9rem;
-  }
-
-  &:hover {
-    border-color: $primary-color;
-    background: rgba($primary-color, 0.2);
-    transform: translateY(-2px);
-  }
-
-  &.active {
-    background: $primary-color;
-    color: $dark-bg;
-    border-color: $primary-color;
-    box-shadow: 0 8px 24px rgba($primary-color, 0.4);
-  }
-}
 
 .docs-content {
   @include glass-effect();
@@ -85,8 +44,7 @@
   }
 }
 
-.litepaper-container,
-.whitepaper-container {
+.litepaper-container {
   min-height: 400px;
   display: flex;
   flex-direction: column;
@@ -259,15 +217,6 @@
   }
 }
 
-.coming-soon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 400px;
-  color: $text-light;
-  font-size: 1.2rem;
-  opacity: 0.6;
-}
 
 @keyframes fadeIn {
   from {

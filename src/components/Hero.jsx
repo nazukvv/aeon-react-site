@@ -5,7 +5,7 @@ export default function Hero() {
   const { t } = useLanguage()
 
   return (
-    <section className="hero">
+    <section className="hero reveal">
       <div className="container">
         <div className="hero-content">
           <h1 className="hero-title">{t.hero_tagline}</h1>

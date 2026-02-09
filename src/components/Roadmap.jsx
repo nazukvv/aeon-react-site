@@ -13,7 +13,7 @@ export default function Roadmap() {
   ]
 
   return (
-    <section id="roadmap" className="roadmap">
+    <section id="roadmap" className="roadmap reveal">
       <div className="container">
         <h2 className="section-title">{t.roadmap_title}</h2>
         

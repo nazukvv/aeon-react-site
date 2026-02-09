@@ -7,6 +7,8 @@ import '../styles/Navigation.scss'
 export default function Navigation() {
   const { language, setLanguage, t } = useLanguage()
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+  const [activeSection, setActiveSection] = useState('about')
+  const [isScrolled, setIsScrolled] = useState(false)
   const location = useLocation()
   const isHome = location.pathname === '/'
 
@@ -29,6 +31,41 @@ export default function Navigation() {
     }
   }, [mobileMenuOpen])
 
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 8)
+    }
+    handleScroll()
+    window.addEventListener('scroll', handleScroll, { passive: true })
+    return () => window.removeEventListener('scroll', handleScroll)
+  }, [])
+
+  useEffect(() => {
+    if (!isHome) return
+
+    const sectionIds = ['about', 'buy', 'tokenomics', 'roadmap', 'community', 'docs']
+    const sections = sectionIds
+      .map((id) => document.getElementById(id))
+      .filter(Boolean)
+
+    if (!sections.length) return
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActiveSection(entry.target.id)
+          }
+        })
+      },
+      { threshold: 0.2, rootMargin: '-30% 0px -50% 0px' }
+    )
+
+    sections.forEach((section) => observer.observe(section))
+
+    return () => observer.disconnect()
+  }, [isHome])
+
   const toggleMobileMenu = () => {
     setMobileMenuOpen(!mobileMenuOpen)
   }
@@ -38,7 +75,7 @@ export default function Navigation() {
   }
 
   return (
-    <nav className="navbar" role="navigation" aria-label="Main navigation">
+    <nav className={`navbar ${isScrolled ? 'scrolled' : ''}`} role="navigation" aria-label="Main navigation">
       <div className="container-nav">
         <Link className="logo" to="/">AEON</Link>
 
@@ -58,12 +95,12 @@ export default function Navigation() {
         <div className="desktop-menu">
           {isHome ? (
             <>
-              <a href="#about">{t.nav_about}</a>
-              <a href="#buy">{t.nav_buy}</a>
-              <a href="#tokenomics">{t.nav_tokenomics}</a>
-              <a href="#roadmap">{t.nav_roadmap}</a>
-              <a href="#community">{t.nav_community}</a>
-              <a href="#docs">{t.nav_docs}</a>
+              <a href="#about" className={activeSection === 'about' ? 'active' : ''}>{t.nav_about}</a>
+              <a href="#buy" className={activeSection === 'buy' ? 'active' : ''}>{t.nav_buy}</a>
+              <a href="#tokenomics" className={activeSection === 'tokenomics' ? 'active' : ''}>{t.nav_tokenomics}</a>
+              <a href="#roadmap" className={activeSection === 'roadmap' ? 'active' : ''}>{t.nav_roadmap}</a>
+              <a href="#community" className={activeSection === 'community' ? 'active' : ''}>{t.nav_community}</a>
+              <a href="#docs" className={activeSection === 'docs' ? 'active' : ''}>{t.nav_docs}</a>
               <Link to="/tiktok-bounty">{t.nav_bounty}</Link>
             </>
           ) : (
