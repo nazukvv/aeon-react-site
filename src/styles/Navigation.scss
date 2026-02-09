@@ -3,7 +3,7 @@
 
 @keyframes slideInRight {
   from {
-    transform: translateX(100%);
+    transform: translateX(12%);
     opacity: 0;
   }
   to {
@@ -23,7 +23,7 @@
 
 @keyframes menuItemSlideIn {
   from {
-    transform: translateX(20px);
+    transform: translateX(16px);
     opacity: 0;
   }
   to {
@@ -244,7 +244,7 @@
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
   overscroll-behavior: contain;
-  animation: slideInRight 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: slideInRight 0.45s cubic-bezier(0.22, 1, 0.36, 1);
   box-shadow: -8px 0 32px rgba($primary-color, 0.15);
 
   @include media-sm {
@@ -280,7 +280,7 @@
   background: rgba($black, 0.4);
   z-index: 998;
   display: block;
-  animation: fadeIn 0.3s ease;
+  animation: fadeIn 0.35s ease;
   backdrop-filter: blur(4px);
 }
 
@@ -335,13 +335,15 @@
     border-radius: $radius-md;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     position: relative;
-    animation: menuItemSlideIn 0.5s ease forwards;
+    animation: menuItemSlideIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 
-    &:nth-child(1) { animation-delay: 0.15s; }
-    &:nth-child(2) { animation-delay: 0.2s; }
-    &:nth-child(3) { animation-delay: 0.25s; }
-    &:nth-child(4) { animation-delay: 0.3s; }
-    &:nth-child(5) { animation-delay: 0.35s; }
+    &:nth-child(1) { animation-delay: 0.08s; }
+    &:nth-child(2) { animation-delay: 0.14s; }
+    &:nth-child(3) { animation-delay: 0.2s; }
+    &:nth-child(4) { animation-delay: 0.26s; }
+    &:nth-child(5) { animation-delay: 0.32s; }
+    &:nth-child(6) { animation-delay: 0.38s; }
+    &:nth-child(7) { animation-delay: 0.44s; }
 
     &:hover {
       color: $secondary-color;
@@ -365,6 +367,18 @@
     &:hover::before {
       height: 100%;
     }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mobile-menu,
+  .mobile-menu-overlay,
+  .mobile-menu-nav a,
+  .mobile-menu-header,
+  .mobile-menu-footer,
+  .hamburger span {
+    animation: none !important;
+    transition: none !important;
   }
 }
 

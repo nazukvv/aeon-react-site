@@ -101,6 +101,115 @@
   border-radius: $radius-sm;
 }
 
+.wallet-table {
+  margin-top: $spacing-2xl;
+  padding: $spacing-lg;
+  border-radius: $radius-lg;
+  @include glass-effect();
+  border: 1px solid rgba($primary-color, 0.2);
+}
+
+.wallet-table-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: $spacing-lg;
+
+  h3 {
+    font-size: 1.4rem;
+    @include gradient-text();
+  }
+
+  p {
+    color: $text-light;
+    font-size: 0.9rem;
+  }
+}
+
+.wallet-table-grid {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.wallet-row {
+  display: grid;
+  grid-template-columns: 180px 1fr 150px;
+  align-items: center;
+  gap: $spacing-md;
+  padding: $spacing-sm;
+  border-radius: $radius-md;
+  background: rgba(26, 31, 58, 0.55);
+  border: 1px solid rgba($primary-color, 0.15);
+  transition: transform $transition-base, border-color $transition-base;
+
+  &:hover {
+    transform: translateY(-2px);
+    border-color: rgba($primary-color, 0.4);
+  }
+}
+
+.wallet-head {
+  background: transparent;
+  border: none;
+  padding: 0 0 $spacing-xs 0;
+  font-weight: 600;
+  color: $text-light;
+}
+
+.wallet-name {
+  font-weight: 600;
+  color: $white;
+}
+
+.wallet-address {
+  color: $text-light;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: color $transition-base;
+
+  &:hover {
+    color: $secondary-color;
+  }
+}
+
+.address-short {
+  display: none;
+}
+
+.wallet-actions {
+  text-align: right;
+}
+
+.wallet-copy {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: $radius-sm;
+  border: 1px solid rgba($primary-color, 0.3);
+  color: $text-light;
+  background: rgba($primary-color, 0.1);
+  transition: all $transition-base;
+  font-size: 0.85rem;
+
+  svg {
+    color: $secondary-color;
+  }
+
+  &:hover {
+    color: $white;
+    background: rgba($primary-color, 0.2);
+    transform: translateY(-2px);
+  }
+
+  &.copied {
+    border-color: rgba($secondary-color, 0.6);
+    color: $secondary-color;
+  }
+}
+
 @include media-lg {
   .tokenomics-content {
     grid-template-columns: 1fr;
@@ -173,5 +282,22 @@
   .tokenomics-note {
     font-size: 0.8rem;
     padding: 0.75rem;
+  }
+
+  .wallet-row {
+    grid-template-columns: 1fr;
+    align-items: flex-start;
+  }
+
+  .wallet-actions {
+    text-align: left;
+  }
+
+  .address-full {
+    display: none;
+  }
+
+  .address-short {
+    display: inline;
   }
 }

@@ -5,8 +5,9 @@ export default function Community() {
   const { t } = useLanguage()
 
   const socialLinks = [
-    { name: 'Twitter', icon: '𝕏', url: 'https://twitter.com/AeonCryptoOff' },
-    { name: 'Telegram', icon: '✈️', url: 'https://t.me/Aeoncryptotg' },
+    { name: t.social_twitter, icon: '𝕏', url: 'https://twitter.com/AeonCryptoOff' },
+    { name: t.social_telegram, icon: '✈️', url: 'https://t.me/Aeoncryptotg' },
+    { name: t.social_tiktok, icon: '🎵', url: 'https://www.tiktok.com/@aeoncrypto' },
   ]
 
   return (
@@ -18,7 +19,7 @@ export default function Community() {
           <p className="community-description">
             {t.community_description}
           </p>
-          
+
           <div className="social-links">
             {socialLinks.map((link, index) => (
               <a key={index} href={link.url} className="social-link" title={link.name} target="_blank" rel="noopener noreferrer">
